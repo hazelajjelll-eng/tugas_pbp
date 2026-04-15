@@ -21,6 +21,21 @@
 $data = mysqli_query($conn, "SELECT * FROM mahasiswa");
 $no = 1;
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 while($row = mysqli_fetch_assoc($data)){
 ?>
 <tr>
